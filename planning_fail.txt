@@ -1,0 +1,69 @@
+﻿node.exe : FAIL tests/agents/planni
+ng-agent.test.ts
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.e
+xe" "C:\Program Files\nodejs/node_m
+o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo          : NotS 
+   pecified: (FAIL tests/agents/p  
+  lanning-agent.test.ts:String)    
+ [], RemoteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+  PlanningAgent
+    횞 should enhance a simple promp
+t using prompt-enhancer (4 ms)
+    ??should generate a full specif
+ication using meta-prompt-generator
+ (2 ms)
+
+  ??PlanningAgent ??should enhance 
+a simple prompt using prompt-enhanc
+er
+
+    expect(received).toContain(expe
+cted) // indexOf
+
+    Expected substring: "TypeScript
+"
+    Received string:    "Enhanced R
+equest:
+    濡쒓렇???섏씠吏 留뚮뱾?댁쨾쨌
+    Applied Skill Context:
+    # Skill: prompt-enhancer
+    # Version: 1.0.0
+    # Description: enhances prompt"
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m         [90m/
+/ Check if the enhanced prompt cont
+ains context from the skill stub[3
+9m
+    [31m[1m>[22m[39m[90m 21 |
+[39m         expect(enhanced)[33m.
+[39mtoContain([32m'TypeScript'[3
+9m)[33m;[39m
+     [90m    |[39m               
+           [31m[1m^[22m[39m
+     [90m 22 |[39m         expect
+(enhanced)[33m.[39mtoContain([32
+m'濡쒓렇???섏씠吏'[39m)[33m;[39m
+     [90m 23 |[39m     })[33m;[
+39m
+     [90m 24 |[39m[0m
+
+      at Object.<anonymous> (tests/
+agents/planning-agent.test.ts:21:26
+)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 passed, 2 
+total
+Snapshots:   0 total
+Time:        0.637 s, estimated 1 s
+Ran all test suites matching tests/
+agents/planning-agent.test.ts.

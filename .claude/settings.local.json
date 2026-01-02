@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/plugin marketplace install:*)",
+      "Skill(feature-planner)",
+      "Skill(feature-planner:*)",
+      "Bash(if [ ! -d \"docs/plans\" ])",
+      "Bash(then mkdir -p docs/plans)",
+      "Bash(fi)",
+      "Bash(if [ ! -d \"D:\\\\Developing works\\\\AI-auto-develop-tool\\\\docs\\\\plans\" ])",
+      "Bash(then mkdir -p \"D:\\\\Developing works\\\\AI-auto-develop-tool\\\\docs\\\\plans\")",
+      "Bash(if [ ! -d \"D:\\Developing works\\AI-auto-develop-tool\\docs\\plans\" ])",
+      "Bash(then mkdir -p \"D:\\Developing works\\AI-auto-develop-tool\\docs\\plans\")",
+      "Bash(ls:*)",
+      "Bash(if [ ! -d \"d:\\\\Developing works\\\\AI-auto-develop-tool\\\\docs\\\\plans\" ])",
+      "Bash(then mkdir -p \"d:\\\\Developing works\\\\AI-auto-develop-tool\\\\docs\\\\plans\")"
+    ]
+  }
+}

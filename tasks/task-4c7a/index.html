@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="sidebar left">
+            <div class="info-panel">
+                <h2>Hold</h2>
+                <canvas id="holdCanvas" width="120" height="120"></canvas>
+            </div>
+            <div class="info-panel">
+                <h2>Score</h2>
+                <div id="score" class="score-display">0</div>
+            </div>
+            <div class="info-panel">
+                <h2>Level</h2>
+                <div id="level" class="level-display">1</div>
+            </div>
+            <div class="info-panel">
+                <h2>Lines</h2>
+                <div id="lines" class="lines-display">0</div>
+            </div>
+        </div>
+
+        <div class="main-game">
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+            <div id="gameOver" class="game-over hidden">
+                <h1>GAME OVER</h1>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Restart</button>
+            </div>
+        </div>
+
+        <div class="sidebar right">
+            <div class="info-panel">
+                <h2>Next</h2>
+                <canvas id="nextCanvas" width="120" height="120"></canvas>
+            </div>
+            <div class="info-panel controls">
+                <h2>Controls</h2>
+                <ul>
+                    <li>← → : Move</li>
+                    <li>↑ : Rotate</li>
+                    <li>↓ : Soft Drop</li>
+                    <li>Space : Hard Drop</li>
+                    <li>C : Hold</li>
+                    <li>P : Pause</li>
+                </ul>
+            </div>
+            <div class="button-group">
+                <button id="pauseBtn">Pause</button>
+                <button id="saveBtn">Save Game</button>
+                <button id="loadBtn">Load Game</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="leaderboard-container">
+        <h2>Leaderboard</h2>
+        <table id="leaderboard">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Score</th>
+                    <th>Level</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="leaderboardBody">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

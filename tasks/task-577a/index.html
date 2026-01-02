@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 그림판</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 웹 그림판</h1>
+        </header>
+
+        <div class="toolbar">
+            <div class="tool-group">
+                <button id="pen-btn" class="tool-btn active" title="펜">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                        <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                        <path d="M2 2l7.586 7.586"/>
+                    </svg>
+                </button>
+
+                <button id="eraser-btn" class="tool-btn" title="지우개">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M20 20H7L3 16l8-8 9 9v3z"/>
+                        <path d="M11 12l6 6"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="tool-group">
+                <label class="color-picker-wrapper">
+                    <span>색상</span>
+                    <input type="color" id="color-picker" value="#000000">
+                </label>
+            </div>
+
+            <div class="tool-group">
+                <label class="brush-size-wrapper">
+                    <span>두께: <span id="brush-size-value">5</span>px</span>
+                    <input type="range" id="brush-size" min="1" max="50" value="5">
+                </label>
+            </div>
+
+            <div class="tool-group">
+                <button id="clear-btn" class="action-btn" title="전체 지우기">
+                    🗑️ 전체 지우기
+                </button>
+
+                <button id="save-btn" class="action-btn" title="이미지 저장">
+                    💾 저장
+                </button>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

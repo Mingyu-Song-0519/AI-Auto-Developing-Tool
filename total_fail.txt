@@ -1,0 +1,334 @@
+﻿node.exe : PASS tests/agents/planni
+ng-agent.test.ts
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.e
+xe" "C:\Program Files\nodejs/node_m
+o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo          : NotS 
+   pecified: (PASS tests/agents/p  
+  lanning-agent.test.ts:String)    
+ [], RemoteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+  PlanningAgent
+    ??should enhance a simple promp
+t using prompt-enhancer (71 ms)
+    ??should generate a full specif
+ication using meta-prompt-generator
+ (3 ms)
+
+  console.log
+    Enhanced Prompt: Enhanced Request:
+    Create a dashboard for user analytics
+    
+    Applied Skill Context:
+    # Skill: prompt-enhancer
+    # Version: 1.0.0
+    # Description: enhances prompt
+    
+    Always use TypeScript and modern best practices.
+
+      at Object.<anonymous> (tests/e2e/planning-workflow.test.ts:23:17)
+
+PASS tests/agents/reporting-agent.t
+est.ts
+  ReportingAgent
+    ??should generate a changelog f
+ile (78 ms)
+    ??should generate a walkthrough
+ file (27 ms)
+    ??should simulate git operation
+s (7 ms)
+
+  console.log
+    Generated Spec: Specification for: Enhanced Request:
+    Create a dashboard for user analytics
+    
+    Applied Skill Context:
+    # Skill: prompt-enhancer
+    # Version: 1.0.0
+    # Description: enhances prompt
+    
+    Always use TypeScript and modern best practices.
+    
+    Project: Coffee Shop
+    Requires: Contact Page in src/app/contact/page.tsx
+    Generated using meta-prompt-generator
+    
+    - clarification questions: ...
+
+      at Object.<anonymous> (tests/e2e/planning-workflow.test.ts:30:17)
+
+FAIL tests/e2e/planning-workflow.te
+st.ts
+  E2E: Planning Workflow
+    횞 should process a user request
+ through the full planning pipeline
+ (31 ms)
+
+  ??E2E: Planning Workflow ??should
+ process a user request through the
+ full planning pipeline
+
+    expect(received).toContain(expe
+cted) // indexOf
+
+    Expected substring: "Meta-Promp
+t Generator"
+    Received string:    "Specificat
+ion for: Enhanced Request:
+    Create a dashboard for user ana
+lytics쨌
+    Applied Skill Context:
+    # Skill: prompt-enhancer
+    # Version: 1.0.0
+    # Description: enhances prompt쨌
+    Always use TypeScript and moder
+n best practices.쨌
+    Project: Coffee Shop
+    Requires: Contact Page in src/a
+pp/contact/page.tsx
+    Generated using meta-prompt-gen
+erator쨌
+    - clarification questions: ..."
+
+    [0m [90m 33 |[39m         ex
+pect(spec)[33m.[39mtoContain([32
+m'clarification questions'[39m)[3
+3m;[39m
+     [90m 34 |[39m         [90m/
+/ Ensure it mentions the skill used
+[39m
+    [31m[1m>[22m[39m[90m 35 |
+[39m         expect(spec)[33m.[39
+mtoContain([32m'Meta-Prompt Genera
+tor'[39m)[33m;[39m
+     [90m    |[39m               
+       [31m[1m^[22m[39m
+     [90m 36 |[39m     })[33m;[
+39m
+     [90m 37 |[39m })[33m;[39m
+     [90m 38 |[39m[0m
+
+      at Object.<anonymous> (tests/
+e2e/planning-workflow.test.ts:35:22
+)
+
+PASS tests/agents/implementation-ag
+ent.test.ts
+  ImplementationAgent
+    ??should generate code files ba
+sed on specification (25 ms)
+    ??should enforce Next.js 15 arc
+hitecture rules (5 ms)
+
+FAIL tests/agents/validation-agent.
+test.ts
+  ValidationAgent
+    ??should pass on clean code (3 
+ms)
+    횞 detect unused variables (2 ms
+)
+    ??detect security vulnerabiliti
+es
+    ??should remediate (1 ms)
+
+  ??ValidationAgent ??detect unused
+ variables
+
+    expect(received).toBe(expected)
+ // Object.is equality
+
+    Expected: true
+    Received: false
+
+    [0m [90m 38 |[39m         [
+36mconst[39m report [33m=[39m [
+36mawait[39m agent[33m.[39manaly
+ze(code)[33m;[39m
+     [90m 39 |[39m         expect
+(report[33m.[39mstatus)[33m.[39
+mtoBe([32m'fail'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 40 |
+[39m         expect(report[33m.[3
+9missues[33m.[39msome((i[33m:[3
+9m [33mValidationIssue[39m) [33m
+=>[39m i[33m.[39mtype [33m===[
+39m [32m'Quality'[39m [33m&&[39
+m i[33m.[39mmessage[33m.[39minc
+ludes([32m'unused'[39m)))[33m.[
+39mtoBe([36mtrue[39m)[33m;[39m
+     [90m    |[39m               
+                                   
+                                   
+                             [31m
+[1m^[22m[39m
+     [90m 41 |[39m     })[33m;[
+39m
+     [90m 42 |[39m
+     [90m 43 |[39m     it([32m'd
+etect security vulnerabilities'[39
+m[33m,[39m [36masync[39m () [3
+3m=>[39m {[0m
+
+      at Object.<anonymous> (tests/
+agents/validation-agent.test.ts:40:
+114)
+
+FAIL tests/skill-registry/load-skil
+ls.test.ts
+  SkillRegistry
+    횞 should load skills from a dir
+ectory (50 ms)
+    횞 should correctly parse skill 
+metadata (20 ms)
+    ??should load skills from multi
+ple directories (4 ms)
+    ??should identify SuperClaude s
+kills (5 ms)
+    ??should parse dependencies (9 
+ms)
+    ??should return null for non-ex
+istent skill (39 ms)
+
+  ??SkillRegistry ??should load ski
+lls from a directory
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+    [0m [90m 15 |[39m         [
+36mconst[39m skills [33m=[39m re
+gistry[33m.[39mgetAllSkills()[33
+m;[39m
+     [90m 16 |[39m         expect
+(skills[33m.[39mlength)[33m.[39
+mtoBeGreaterThan([35m0[39m)[33m;
+[39m
+    [31m[1m>[22m[39m[90m 17 |
+[39m         expect(skills[33m.[3
+9mfind(s [33m=>[39m s[33m.[39mn
+ame [33m===[39m [32m'Meta-Prompt
+ Generator'[39m))[33m.[39mtoBeDe
+fined()[33m;[39m
+     [90m    |[39m               
+                                   
+                    [31m[1m^[22m
+[39m
+     [90m 18 |[39m     })[33m;[
+39m
+     [90m 19 |[39m
+     [90m 20 |[39m     it([32m's
+hould correctly parse skill metadat
+a'[39m[33m,[39m [36masync[39m 
+() [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/
+skill-registry/load-skills.test.ts:
+17:70)
+
+  ??SkillRegistry ??should correctl
+y parse skill metadata
+
+    expect(received).toBe(expected)
+ // Object.is equality
+
+    Expected: "1.0.0"
+    Received: undefined
+
+    [0m [90m 22 |[39m         [
+36mconst[39m skill [33m=[39m reg
+istry[33m.[39mgetSkill([32m'Meta
+-Prompt Generator'[39m)[33m;[39m
+     [90m 23 |[39m         expect
+(skill)[33m.[39mtoBeDefined()[33
+m;[39m
+    [31m[1m>[22m[39m[90m 24 |
+[39m         expect(skill[33m?[39
+m[33m.[39mversion)[33m.[39mtoBe
+([32m'1.0.0'[39m)[33m;[39m
+     [90m    |[39m               
+                 [31m[1m^[22m[3
+9m
+     [90m 25 |[39m         expect
+(skill[33m?[39m[33m.[39mdescrip
+tion)[33m.[39mtoContain([32m'det
+ailed prompts'[39m)[33m;[39m
+     [90m 26 |[39m     })[33m;[
+39m
+     [90m 27 |[39m[0m
+
+      at Object.<anonymous> (tests/
+skill-registry/load-skills.test.ts:
+24:32)
+
+PASS tests/snapshots/generated-comp
+onents.test.ts
+  ImplementationAgent Snapshot
+    ??generated Contact Page should
+ match snapshot (10 ms)
+
+  console.log
+    Starting workflow for: "Create a simple landing page for a coffee shop."
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:36:21)
+
+  console.log
+    --- Phase 1: Planning ---
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:39:21)
+
+  console.log
+    Specification generated.
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:41:21)
+
+  console.log
+    --- Phase 2: Implementation ---
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:44:21)
+
+  console.log
+    Initial code implemented.
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:46:21)
+
+  console.log
+    --- Phase 3: Validation ---
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:49:21)
+
+  console.log
+    Issues found in page.tsx. remediating...
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:62:33)
+
+  console.log
+    --- Phase 4: Reporting ---
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:73:21)
+
+  console.log
+    Simulated commit and push: [feat: automated workflow completion] to origin/main.
+
+      at WorkflowOrchestrator.execute (src/core/workflow-orchestrator.ts:89:21)
+
+PASS tests/e2e/full-workflow.test.t
+s
+  Full Workflow E2E
+    ??should complete a full workfl
+ow from user request to final repor
+t (42 ms)
+
+Test Suites: 3 failed, 5 passed, 8 
+total
+Tests:       4 failed, 16 passed, 2
+0 total
+Snapshots:   1 passed, 1 total
+Time:        2.115 s, estimated 3 s
+Ran all test suites.

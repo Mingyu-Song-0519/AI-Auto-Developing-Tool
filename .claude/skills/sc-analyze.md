@@ -1,0 +1,3 @@
+# Skill: sc:analyze
+# Version: 1.0.0
+# Description: analysis skill
